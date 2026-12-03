@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tinynames.vercel.app/sitemap.xml
+Sitemap: https://baby-name-meaningcom.vercel.app/sitemap.xml
